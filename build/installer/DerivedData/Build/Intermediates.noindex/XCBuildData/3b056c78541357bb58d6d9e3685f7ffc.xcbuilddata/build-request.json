@@ -1,0 +1,65 @@
+{
+  "buildCommand" : {
+    "command" : "build",
+    "skipDependencies" : false,
+    "style" : "buildOnly"
+  },
+  "configuredTargets" : [
+    {
+      "guid" : "5e0f394f231d91083faca7adc56b8255ea95f267a48b1971200148cda8280c35"
+    }
+  ],
+  "containerPath" : "/Users/saar/Documents/ASA_Coding/Battery_Alert/Battery_Alert.xcodeproj",
+  "continueBuildingAfterErrors" : false,
+  "dependencyScope" : "workspace",
+  "enableIndexBuildArena" : false,
+  "hideShellScriptEnvironment" : false,
+  "parameters" : {
+    "action" : "build",
+    "activeArchitecture" : "arm64",
+    "activeRunDestination" : {
+      "disableOnlyActiveArch" : false,
+      "hostTargetedPlatform" : null,
+      "platform" : "macosx",
+      "sdk" : "macosx26.5",
+      "sdkVariant" : "macos",
+      "supportedArchitectures" : [
+        "arm64e",
+        "arm64",
+        "x86_64"
+      ],
+      "targetArchitecture" : "arm64"
+    },
+    "arenaInfo" : {
+      "buildIntermediatesPath" : "/Users/saar/Documents/ASA_Coding/Battery_Alert/build/installer/DerivedData/Build/Intermediates.noindex",
+      "buildProductsPath" : "/Users/saar/Documents/ASA_Coding/Battery_Alert/build/installer/DerivedData/Build/Products",
+      "derivedDataPath" : "/Users/saar/Documents/ASA_Coding/Battery_Alert/build/installer/DerivedData",
+      "indexDataStoreFolderPath" : "/Users/saar/Documents/ASA_Coding/Battery_Alert/build/installer/DerivedData/Index.noindex/DataStore",
+      "indexEnableDataStore" : true,
+      "indexPCHPath" : "/Users/saar/Documents/ASA_Coding/Battery_Alert/build/installer/DerivedData/Index.noindex/PrecompiledHeaders",
+      "pchPath" : "/Users/saar/Documents/ASA_Coding/Battery_Alert/build/installer/DerivedData/Build/Intermediates.noindex/PrecompiledHeaders"
+    },
+    "configurationName" : "Release",
+    "overrides" : {
+      "commandLine" : {
+        "table" : {
+          "CODE_SIGNING_ALLOWED" : "NO"
+        }
+      },
+      "synthesized" : {
+        "table" : {
+          "ACTION" : "build",
+          "ENABLE_PREVIEWS" : "NO",
+          "ENABLE_XOJIT_PREVIEWS" : "YES",
+          "ONLY_ACTIVE_ARCH" : "YES"
+        }
+      }
+    }
+  },
+  "schemeCommand" : "launch",
+  "showNonLoggedProgress" : true,
+  "useDryRun" : false,
+  "useImplicitDependencies" : true,
+  "useLegacyBuildLocations" : false,
+  "useParallelTargets" : true
+}

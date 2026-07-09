@@ -1,0 +1,22 @@
+#!/bin/sh
+set -eu
+
+HELPER="/Library/PrivilegedHelperTools/com.asa.BatteryAlertWakeHelper"
+PLIST="/Library/LaunchDaemons/com.asa.BatteryAlertWakeHelper.plist"
+
+# LaunchDaemons müssen root:wheel gehören, sonst lehnt launchd das Laden ab.
+chown root:wheel "$HELPER"
+chmod 755 "$HELPER"
+chown root:wheel "$PLIST"
+chmod 644 "$PLIST"
+
+# Vorhandene Instanzen sauber ersetzen, damit Updates direkt aktiv werden.
+if /bin/launchctl print system/com.asa.BatteryAlertWakeHelper >/dev/null 2>&1; then
+    /bin/launchctl bootout system "$PLIST" >/dev/null 2>&1 || true
+fi
+
+/bin/launchctl bootstrap system "$PLIST"
+/bin/launchctl enable system/com.asa.BatteryAlertWakeHelper
+/bin/launchctl kickstart -k system/com.asa.BatteryAlertWakeHelper
+
+exit 0

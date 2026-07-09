@@ -1,0 +1,16 @@
+{
+  "source": "/Users/saar/Documents/ASA_Coding/Battery_Alert/Battery_Alert/ContentView.swift",
+  "tables": {
+    "Localizable": [
+      {
+        "comment": "",
+        "key": "Battery Alert läuft über die Menüleiste.",
+        "location": {
+          "startingColumn": 18,
+          "startingLine": 13
+        }
+      }
+    ]
+  },
+  "version": 1
+}

@@ -1,0 +1,12 @@
+{
+  "/Users/saar/Documents/ASA_Coding/Battery_Alert/Battery_Alert/App.swift" : {
+    "abi-baseline-json" : "/Users/saar/Documents/ASA_Coding/Battery_Alert/build/installer-debug/DerivedData/Build/Intermediates.noindex/Battery_Alert.build/Release/Battery_Alert.build/Objects-normal/arm64/Battery_Alert.abi.json",
+    "const-values" : "/Users/saar/Documents/ASA_Coding/Battery_Alert/build/installer-debug/DerivedData/Build/Intermediates.noindex/Battery_Alert.build/Release/Battery_Alert.build/Objects-normal/arm64/Battery_Alert-primary.swiftconstvalues",
+    "dependencies" : "/Users/saar/Documents/ASA_Coding/Battery_Alert/build/installer-debug/DerivedData/Build/Intermediates.noindex/Battery_Alert.build/Release/Battery_Alert.build/Objects-normal/arm64/Battery_Alert-primary.d",
+    "diagnostics" : "/Users/saar/Documents/ASA_Coding/Battery_Alert/build/installer-debug/DerivedData/Build/Intermediates.noindex/Battery_Alert.build/Release/Battery_Alert.build/Objects-normal/arm64/Battery_Alert-primary.dia",
+    "objc-header" : "/Users/saar/Documents/ASA_Coding/Battery_Alert/build/installer-debug/DerivedData/Build/Intermediates.noindex/Battery_Alert.build/Release/Battery_Alert.build/Objects-normal/arm64/Battery_Alert-Swift.h",
+    "swiftdoc" : "/Users/saar/Documents/ASA_Coding/Battery_Alert/build/installer-debug/DerivedData/Build/Intermediates.noindex/Battery_Alert.build/Release/Battery_Alert.build/Objects-normal/arm64/Battery_Alert.swiftdoc",
+    "swiftmodule" : "/Users/saar/Documents/ASA_Coding/Battery_Alert/build/installer-debug/DerivedData/Build/Intermediates.noindex/Battery_Alert.build/Release/Battery_Alert.build/Objects-normal/arm64/Battery_Alert.swiftmodule",
+    "swiftsourceinfo" : "/Users/saar/Documents/ASA_Coding/Battery_Alert/build/installer-debug/DerivedData/Build/Intermediates.noindex/Battery_Alert.build/Release/Battery_Alert.build/Objects-normal/arm64/Battery_Alert.swiftsourceinfo"
+  }
+}

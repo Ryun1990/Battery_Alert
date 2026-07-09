@@ -1,0 +1,66 @@
+{
+  "" : {
+    "const-values" : "/Users/saar/Documents/ASA_Coding/Battery_Alert/build/installer-debug/DerivedData/Build/Intermediates.noindex/Battery_Alert.build/Release/Battery_Alert.build/Objects-normal/arm64/Battery_Alert-primary.swiftconstvalues",
+    "dependencies" : "/Users/saar/Documents/ASA_Coding/Battery_Alert/build/installer-debug/DerivedData/Build/Intermediates.noindex/Battery_Alert.build/Release/Battery_Alert.build/Objects-normal/arm64/Battery_Alert-primary.d",
+    "diagnostics" : "/Users/saar/Documents/ASA_Coding/Battery_Alert/build/installer-debug/DerivedData/Build/Intermediates.noindex/Battery_Alert.build/Release/Battery_Alert.build/Objects-normal/arm64/Battery_Alert-primary.dia",
+    "emit-module-dependencies" : "/Users/saar/Documents/ASA_Coding/Battery_Alert/build/installer-debug/DerivedData/Build/Intermediates.noindex/Battery_Alert.build/Release/Battery_Alert.build/Objects-normal/arm64/Battery_Alert-primary-emit-module.d",
+    "emit-module-diagnostics" : "/Users/saar/Documents/ASA_Coding/Battery_Alert/build/installer-debug/DerivedData/Build/Intermediates.noindex/Battery_Alert.build/Release/Battery_Alert.build/Objects-normal/arm64/Battery_Alert-primary-emit-module.dia",
+    "pch" : "/Users/saar/Documents/ASA_Coding/Battery_Alert/build/installer-debug/DerivedData/Build/Intermediates.noindex/Battery_Alert.build/Release/Battery_Alert.build/Objects-normal/arm64/Battery_Alert-primary-Bridging-header.pch",
+    "swift-dependencies" : "/Users/saar/Documents/ASA_Coding/Battery_Alert/build/installer-debug/DerivedData/Build/Intermediates.noindex/Battery_Alert.build/Release/Battery_Alert.build/Objects-normal/arm64/Battery_Alert-primary.swiftdeps"
+  },
+  "/Users/saar/Documents/ASA_Coding/Battery_Alert/Battery_Alert/App.swift" : {
+    "index-unit-output-path" : "/Battery_Alert.build/Release/Battery_Alert.build/Objects-normal/arm64/App.o",
+    "llvm-bc" : "/Users/saar/Documents/ASA_Coding/Battery_Alert/build/installer-debug/DerivedData/Build/Intermediates.noindex/Battery_Alert.build/Release/Battery_Alert.build/Objects-normal/arm64/App.bc",
+    "object" : "/Users/saar/Documents/ASA_Coding/Battery_Alert/build/installer-debug/DerivedData/Build/Intermediates.noindex/Battery_Alert.build/Release/Battery_Alert.build/Objects-normal/arm64/App.o"
+  },
+  "/Users/saar/Documents/ASA_Coding/Battery_Alert/Battery_Alert/BatteryManager.swift" : {
+    "index-unit-output-path" : "/Battery_Alert.build/Release/Battery_Alert.build/Objects-normal/arm64/BatteryManager.o",
+    "llvm-bc" : "/Users/saar/Documents/ASA_Coding/Battery_Alert/build/installer-debug/DerivedData/Build/Intermediates.noindex/Battery_Alert.build/Release/Battery_Alert.build/Objects-normal/arm64/BatteryManager.bc",
+    "object" : "/Users/saar/Documents/ASA_Coding/Battery_Alert/build/installer-debug/DerivedData/Build/Intermediates.noindex/Battery_Alert.build/Release/Battery_Alert.build/Objects-normal/arm64/BatteryManager.o"
+  },
+  "/Users/saar/Documents/ASA_Coding/Battery_Alert/Battery_Alert/BatteryMonitor.swift" : {
+    "index-unit-output-path" : "/Battery_Alert.build/Release/Battery_Alert.build/Objects-normal/arm64/BatteryMonitor.o",
+    "llvm-bc" : "/Users/saar/Documents/ASA_Coding/Battery_Alert/build/installer-debug/DerivedData/Build/Intermediates.noindex/Battery_Alert.build/Release/Battery_Alert.build/Objects-normal/arm64/BatteryMonitor.bc",
+    "object" : "/Users/saar/Documents/ASA_Coding/Battery_Alert/build/installer-debug/DerivedData/Build/Intermediates.noindex/Battery_Alert.build/Release/Battery_Alert.build/Objects-normal/arm64/BatteryMonitor.o"
+  },
+  "/Users/saar/Documents/ASA_Coding/Battery_Alert/Battery_Alert/Battery_AlertApp 2.swift" : {
+    "index-unit-output-path" : "/Battery_Alert.build/Release/Battery_Alert.build/Objects-normal/arm64/Battery_AlertApp 2.o",
+    "llvm-bc" : "/Users/saar/Documents/ASA_Coding/Battery_Alert/build/installer-debug/DerivedData/Build/Intermediates.noindex/Battery_Alert.build/Release/Battery_Alert.build/Objects-normal/arm64/Battery_AlertApp 2.bc",
+    "object" : "/Users/saar/Documents/ASA_Coding/Battery_Alert/build/installer-debug/DerivedData/Build/Intermediates.noindex/Battery_Alert.build/Release/Battery_Alert.build/Objects-normal/arm64/Battery_AlertApp 2.o"
+  },
+  "/Users/saar/Documents/ASA_Coding/Battery_Alert/Battery_Alert/ContentView.swift" : {
+    "index-unit-output-path" : "/Battery_Alert.build/Release/Battery_Alert.build/Objects-normal/arm64/ContentView.o",
+    "llvm-bc" : "/Users/saar/Documents/ASA_Coding/Battery_Alert/build/installer-debug/DerivedData/Build/Intermediates.noindex/Battery_Alert.build/Release/Battery_Alert.build/Objects-normal/arm64/ContentView.bc",
+    "object" : "/Users/saar/Documents/ASA_Coding/Battery_Alert/build/installer-debug/DerivedData/Build/Intermediates.noindex/Battery_Alert.build/Release/Battery_Alert.build/Objects-normal/arm64/ContentView.o"
+  },
+  "/Users/saar/Documents/ASA_Coding/Battery_Alert/Battery_Alert/MenuBarView.swift" : {
+    "index-unit-output-path" : "/Battery_Alert.build/Release/Battery_Alert.build/Objects-normal/arm64/MenuBarView.o",
+    "llvm-bc" : "/Users/saar/Documents/ASA_Coding/Battery_Alert/build/installer-debug/DerivedData/Build/Intermediates.noindex/Battery_Alert.build/Release/Battery_Alert.build/Objects-normal/arm64/MenuBarView.bc",
+    "object" : "/Users/saar/Documents/ASA_Coding/Battery_Alert/build/installer-debug/DerivedData/Build/Intermediates.noindex/Battery_Alert.build/Release/Battery_Alert.build/Objects-normal/arm64/MenuBarView.o"
+  },
+  "/Users/saar/Documents/ASA_Coding/Battery_Alert/Battery_Alert/Models.swift" : {
+    "index-unit-output-path" : "/Battery_Alert.build/Release/Battery_Alert.build/Objects-normal/arm64/Models.o",
+    "llvm-bc" : "/Users/saar/Documents/ASA_Coding/Battery_Alert/build/installer-debug/DerivedData/Build/Intermediates.noindex/Battery_Alert.build/Release/Battery_Alert.build/Objects-normal/arm64/Models.bc",
+    "object" : "/Users/saar/Documents/ASA_Coding/Battery_Alert/build/installer-debug/DerivedData/Build/Intermediates.noindex/Battery_Alert.build/Release/Battery_Alert.build/Objects-normal/arm64/Models.o"
+  },
+  "/Users/saar/Documents/ASA_Coding/Battery_Alert/Battery_Alert/NotificationManager.swift" : {
+    "index-unit-output-path" : "/Battery_Alert.build/Release/Battery_Alert.build/Objects-normal/arm64/NotificationManager.o",
+    "llvm-bc" : "/Users/saar/Documents/ASA_Coding/Battery_Alert/build/installer-debug/DerivedData/Build/Intermediates.noindex/Battery_Alert.build/Release/Battery_Alert.build/Objects-normal/arm64/NotificationManager.bc",
+    "object" : "/Users/saar/Documents/ASA_Coding/Battery_Alert/build/installer-debug/DerivedData/Build/Intermediates.noindex/Battery_Alert.build/Release/Battery_Alert.build/Objects-normal/arm64/NotificationManager.o"
+  },
+  "/Users/saar/Documents/ASA_Coding/Battery_Alert/Battery_Alert/PushoverManager.swift" : {
+    "index-unit-output-path" : "/Battery_Alert.build/Release/Battery_Alert.build/Objects-normal/arm64/PushoverManager.o",
+    "llvm-bc" : "/Users/saar/Documents/ASA_Coding/Battery_Alert/build/installer-debug/DerivedData/Build/Intermediates.noindex/Battery_Alert.build/Release/Battery_Alert.build/Objects-normal/arm64/PushoverManager.bc",
+    "object" : "/Users/saar/Documents/ASA_Coding/Battery_Alert/build/installer-debug/DerivedData/Build/Intermediates.noindex/Battery_Alert.build/Release/Battery_Alert.build/Objects-normal/arm64/PushoverManager.o"
+  },
+  "/Users/saar/Documents/ASA_Coding/Battery_Alert/Battery_Alert/SettingsView.swift" : {
+    "index-unit-output-path" : "/Battery_Alert.build/Release/Battery_Alert.build/Objects-normal/arm64/SettingsView.o",
+    "llvm-bc" : "/Users/saar/Documents/ASA_Coding/Battery_Alert/build/installer-debug/DerivedData/Build/Intermediates.noindex/Battery_Alert.build/Release/Battery_Alert.build/Objects-normal/arm64/SettingsView.bc",
+    "object" : "/Users/saar/Documents/ASA_Coding/Battery_Alert/build/installer-debug/DerivedData/Build/Intermediates.noindex/Battery_Alert.build/Release/Battery_Alert.build/Objects-normal/arm64/SettingsView.o"
+  },
+  "/Users/saar/Documents/ASA_Coding/Battery_Alert/build/installer-debug/DerivedData/Build/Intermediates.noindex/Battery_Alert.build/Release/Battery_Alert.build/DerivedSources/GeneratedAssetSymbols.swift" : {
+    "index-unit-output-path" : "/Battery_Alert.build/Release/Battery_Alert.build/Objects-normal/arm64/GeneratedAssetSymbols.o",
+    "llvm-bc" : "/Users/saar/Documents/ASA_Coding/Battery_Alert/build/installer-debug/DerivedData/Build/Intermediates.noindex/Battery_Alert.build/Release/Battery_Alert.build/Objects-normal/arm64/GeneratedAssetSymbols.bc",
+    "object" : "/Users/saar/Documents/ASA_Coding/Battery_Alert/build/installer-debug/DerivedData/Build/Intermediates.noindex/Battery_Alert.build/Release/Battery_Alert.build/Objects-normal/arm64/GeneratedAssetSymbols.o"
+  }
+}

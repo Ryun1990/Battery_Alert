@@ -1,0 +1,5 @@
+---
+triple:          'arm64-apple-darwin'
+binary-path:     '/Users/saar/Documents/ASA_Coding/Battery_Alert/build/installer/DerivedData/Build/Products/Release/Battery_Alert.app/Contents/MacOS/Battery_Alert'
+relocations:     []
+...
